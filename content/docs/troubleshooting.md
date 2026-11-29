@@ -22,6 +22,7 @@ If nothing here helps, ask your instructor, with the exact command, the **full**
 | `ModuleNotFoundError` when you run a script, but `uv run` works | You ran plain `python`, which isn't the project's environment. Use `uv run`, or activate `.venv` |
 | `ModuleNotFoundError` in VS Code or a notebook | The wrong interpreter or kernel: select the folder's `.venv` ([`setup-vscode.md`](setup-vscode.md)) |
 | `No module named ...` after `git pull` | A new session needs new packages: run `uv sync` in the course repository |
+| `VIRTUAL_ENV=content\.venv does not match the project environment path .venv` | An older course environment is still activated. Run `deactivate` (or close and reopen the terminal), remove the obsolete `content/.venv` folder if it remains, then run `uv sync` from the repository root. Do not use `uv sync --active`: the root `.venv` is the intended shared environment. |
 | `error: The lockfile at uv.lock needs to be updated, but --locked was provided` | `pyproject.toml` changed without `uv lock`. Run `uv lock`, then commit both files |
 | Python 3.12 or older reported, or `requires-python` errors | Run `uv python install 3.13`. Check the project has `.python-version` containing `3.13` |
 | Strange errors after moving or renaming a project folder | `.venv` contains absolute paths. Delete `.venv`, then run `uv sync` |

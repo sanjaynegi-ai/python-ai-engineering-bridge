@@ -87,7 +87,7 @@ Run `git pull` at the start of each weekend to get the new material.
    uv sync
    ```
 
-3. Open the folder in VS Code, start with `sessions/session-00/notebooks/01-concepts.ipynb`, and select the `.venv` kernel.
+3. Keep the repository root open in VS Code, start with `content/sessions/session-00/notebooks/01-concepts.ipynb`, and select the root `.venv` kernel.
 
 Prefer `venv` or Conda to `uv`? See [`docs/setup-venv.md`](docs/setup-venv.md) or [`docs/setup-conda.md`](docs/setup-conda.md). The course itself uses `uv` throughout.
 
@@ -177,7 +177,7 @@ See [`assessments/python-readiness.md`](assessments/python-readiness.md) for the
 - [`docs/debugging-python.md`](docs/debugging-python.md): reading tracebacks and using the debugger.
 - [`docs/api-key-security.md`](docs/api-key-security.md): keeping keys safe, and what to do if one leaks.
 
-To check that your copy of the repository is intact, run `uv run python scripts/validate_repository.py` and `uv run python scripts/validate_notebooks.py`.
+To check that your copy of the repository is intact, run `uv run python content/scripts/validate_repository.py` and `uv run python content/scripts/validate_notebooks.py` from the repository root.
 
 Found a mistake in the material? See [`CONTRIBUTING.md`](CONTRIBUTING.md).
 

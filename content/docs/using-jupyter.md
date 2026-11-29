@@ -14,6 +14,8 @@ uv run jupyter lab
 
 It opens in your browser, already using the course environment.
 
+Keep JupyterLab's file browser at the repository root and open notebooks under `content/sessions/`. Do not run a second `uv sync` inside `content/` or an individual session.
+
 ## Running cells
 
 - Run cells **from the top, in order**. Later cells use names that earlier cells define.
@@ -36,8 +38,8 @@ From Session 09, some notebooks can call an LLM provider. They do so **only if y
 To confirm that every notebook runs from a fresh kernel in your environment:
 
 ```bash
-uv run python scripts/validate_notebooks.py
-uv run python scripts/validate_notebooks.py sessions/session-03     # one session
+uv run python content/scripts/validate_notebooks.py
+uv run python content/scripts/validate_notebooks.py sessions/session-03
 ```
 
 ## Common problems

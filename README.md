@@ -69,6 +69,17 @@ The complete learner guide contains prerequisites, setup instructions, the relea
 
 ### [Start here: open the course content →](content/README.md)
 
+## One environment for every notebook
+
+From this repository root, run:
+
+```bash
+uv sync
+uv run jupyter lab
+```
+
+The root `.venv` contains the dependencies for all course notebooks. Open notebooks under `content/sessions/`; no session-level installation is required. The optional local Hugging Face Transformers demonstration in Session 00 is explicitly marked **Google Colab only** and is skipped when run locally.
+
 ---
 
 ## About the mentor

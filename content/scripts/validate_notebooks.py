@@ -2,9 +2,9 @@
 
 Run from the repository root, in the course environment:
 
-    uv run python scripts/validate_notebooks.py                  # every notebook
-    uv run python scripts/validate_notebooks.py sessions/session-03
-    uv run python scripts/validate_notebooks.py --no-execute     # format checks only
+    uv run python content/scripts/validate_notebooks.py                  # every notebook
+    uv run python content/scripts/validate_notebooks.py sessions/session-03
+    uv run python content/scripts/validate_notebooks.py --no-execute     # format checks only
 
 Each notebook declares how it may be executed, in its metadata (`course.execution`):
 

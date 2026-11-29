@@ -51,7 +51,7 @@ uv sync
 
 ```bash
 uv run python --version                        # Python 3.13.x
-uv run python scripts/validate_notebooks.py sessions/session-01
+uv run python content/scripts/validate_notebooks.py sessions/session-01
 ```
 
 The second command runs Session 01's notebooks from a fresh kernel. It should end with `Failed: 0`.
@@ -59,7 +59,7 @@ The second command runs Session 01's notebooks from a fresh kernel. It should en
 ## 5. Open the first notebook
 
 1. In VS Code: **File → Open Folder**, and choose `python-ai-engineering-bridge`.
-2. Open `sessions/session-01/notebooks/01-concepts.ipynb`.
+2. Open `content/sessions/session-01/notebooks/01-concepts.ipynb`.
 3. Click **Select Kernel** (top right) → **Python Environments** → the one in `.venv`.
 4. Run the first code cell.
 

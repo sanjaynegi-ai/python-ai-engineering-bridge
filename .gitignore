@@ -8,6 +8,9 @@
 /*
 !/.gitignore
 !/README.md
+!/.python-version
+!/pyproject.toml
+!/uv.lock
 !/content/
 
 # Authoring instructions and internal resources (explicit for clarity)
