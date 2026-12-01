@@ -55,6 +55,10 @@ By the end of this session you will be able to:
 | Hand validation of external records | Independent implementation |
 | Exit codes and stderr for command-line tools | Independent implementation |
 
+## Recommended self-study path
+
+Work through `01-concepts.ipynb` from top to bottom and complete its prediction and modification prompts before opening the answers in `02-practice-quiz.ipynb`. Then copy the workbook starter into a separate project and implement one milestone at a time, running `check_report.py` after each change. The checker is feedback, not a substitute for reading the function docstrings: together, the workbook requirements and docstrings define the contract.
+
 
 
 ## Guided exercises
@@ -93,7 +97,7 @@ Build `incident_report.py`, a configurable job that reads a folder of synthetic 
 | `global` to update a counter | Pass values in, return results |
 | Treating type hints as validation | Validate external data at run time |
 | `except:` or `except Exception: pass` | Catch specific exceptions; handle or re-raise |
-| Raising inside `except` without `from` | `raise NewError(...) from error` |
+| Translating an exception without making the cause explicit | `raise NewError(...) from error` |
 | One bad input stopping a whole batch | Handle per-item errors in the loop that owns the batch |
 | `open(path)` without `with` or `encoding` | `with open(path, encoding="utf-8") as file:` |
 | Assuming parsed JSON has the right shape | Check the shape, then validate every record |

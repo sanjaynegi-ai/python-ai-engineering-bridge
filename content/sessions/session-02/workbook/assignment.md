@@ -51,10 +51,10 @@ Copy the three starter files from the course repository into your project folder
 
 ```bash
 # macOS / Linux / Git Bash
-cp ~/python-ai-engineering-bridge/sessions/session-02/workbook/starter/*.py .
+cp ~/python-ai-engineering-bridge/content/sessions/session-02/workbook/starter/*.py .
 
 # PowerShell
-Copy-Item ~\python-ai-engineering-bridge\sessions\session-02\workbook\starter\*.py .
+Copy-Item ~\python-ai-engineering-bridge\content\sessions\session-02\workbook\starter\*.py .
 ```
 
 You won't need the `main.py` that `uv init` created, so delete it.

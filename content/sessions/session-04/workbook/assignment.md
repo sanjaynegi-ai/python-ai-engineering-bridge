@@ -41,10 +41,10 @@ Copy the **starter project** from the course repository into a new folder outsid
 
 ```bash
 # macOS / Linux / Git Bash
-cp -r ~/python-ai-engineering-bridge/projects/01-python-data-processor/starter ~/skillup/incident-report
+cp -r ~/python-ai-engineering-bridge/content/projects/01-python-data-processor/starter ~/skillup/incident-report
 
 # PowerShell
-Copy-Item -Recurse ~\python-ai-engineering-bridge\projects\01-python-data-processor\starter ~\skillup\incident-report
+Copy-Item -Recurse ~\python-ai-engineering-bridge\content\projects\01-python-data-processor\starter ~\skillup\incident-report
 ```
 
 Then:
@@ -205,7 +205,7 @@ uv run ruff check .
 uv run pytest
 ```
 
-The project's Ruff rules are stricter than the defaults you've used so far: `B`, `UP` and `SIM` are switched on. Fix what they report; `uv run ruff check --fix .` handles the safe fixes. Then commit, and mark the checkpoint:
+The project's Ruff rules are stricter than the defaults you've used so far: `B`, `UP`, `SIM` and `T10` are switched on. `T10` catches debugger calls accidentally left in the code. Fix what Ruff reports; `uv run ruff check --fix .` handles the safe fixes. Then commit, and mark the checkpoint:
 
 ```bash
 git add .

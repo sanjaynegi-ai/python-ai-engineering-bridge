@@ -53,6 +53,10 @@ By the end of this session you will be able to:
 | `breakpoint()`, pdb commands, `pytest --pdb`, the VS Code debugger | Independent implementation |
 | Coverage and type checkers | Awareness (extension) |
 
+## Recommended self-study path
+
+Work through `01-concepts.ipynb`, then complete `03-debugging-lab.ipynb` before taking `02-practice-quiz.ipynb`; the filenames reflect their artifact type, not the recommended reading order. In the workbook, read the starter project and acceptance tests before implementing a module. Run the narrow test file named by each milestone first, then the full suite, so failures remain small and explainable.
+
 
 
 ## Guided exercises
@@ -92,7 +96,7 @@ Restructure your Session 02 and 03 code into an installable package with typed d
 | `assert (x == y, "message")` | `assert x == y, "message"` |
 | Module-level test data that tests modify | A fixture that returns fresh data per test |
 | A test you've never seen fail | Break the code once and watch it fail |
-| `breakpoint()` left in committed code | Remove it before committing |
+| `breakpoint()` left in committed code | Remove it before committing; the project enables Ruff's `T10` debugger checks |
 
 ## Reading resources
 

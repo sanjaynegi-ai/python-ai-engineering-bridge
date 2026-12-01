@@ -66,7 +66,7 @@ LangChain will help with selected model and retrieval integrations. It is a tool
 ## Self-study path
 
 1. Work through [`notebooks/01-concepts.ipynb`](notebooks/01-concepts.ipynb).
-2. Run the notebook setup cells. They install into the active local or Google Colab kernel and load provider settings from `.env`.
+2. Run the notebook setup cells. In Google Colab they install the required packages; locally they use the repository's `.venv` created by `uv sync`. They also load provider settings from `.env` when it is present.
 3. In Colab, upload `.env` through the Files panel. Never place credentials directly in a code cell or commit the file.
 4. Run the offline cells first. Network and local-model cells are clearly marked optional.
 5. Complete [`notebooks/02-practice-quiz.ipynb`](notebooks/02-practice-quiz.ipynb).

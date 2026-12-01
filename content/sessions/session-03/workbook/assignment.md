@@ -53,10 +53,10 @@ Delete the generated `main.py`. Then copy in:
 
    ```bash
    # macOS / Linux / Git Bash
-   cp -r ~/python-ai-engineering-bridge/sessions/session-03/workbook/starter/. .
+   cp -r ~/python-ai-engineering-bridge/content/sessions/session-03/workbook/starter/. .
 
    # PowerShell
-   Copy-Item -Recurse ~\python-ai-engineering-bridge\sessions\session-03\workbook\starter\* .
+   Copy-Item -Recurse ~\python-ai-engineering-bridge\content\sessions\session-03\workbook\starter\* .
    ```
 
 2. **Your own Session 02 files**, `ticket_summary.py` and `sample_tickets.py`, from your `ticket-summary` project. `incident_report.py` imports your functions from there.
@@ -171,7 +171,7 @@ Run `uv run check_report.py` after each step; the first four checks are about th
 
 1. Open the file with `with open(path, encoding="utf-8") as file:` and `json.load(file)`.
 2. Catch `FileNotFoundError` and `json.JSONDecodeError` **separately**, and raise `ConfigError(...) from error` for each, with a message that includes the file name.
-3. After parsing (outside the `try`), check: it's a dict; it has all three keys; the two paths are strings; `sla_hours` is a dict whose values are positive integers. Remember that `True` is an `int`.
+3. After parsing (outside the `try`), check: it's a dict; it has all three keys; the two paths are strings; `sla_hours` is a dict whose keys are strings and whose values are positive integers. Remember that `True` is an `int`.
 4. Resolve the paths relative to **the config file's folder**: `path.parent / raw["input_dir"]`.
 
 In `NOTES.md`: why resolve paths relative to the config file, rather than to the folder you happen to run the command from? What would break in a scheduled job if you didn't?

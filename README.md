@@ -71,12 +71,22 @@ The complete learner guide contains prerequisites, setup instructions, the relea
 
 ## One environment for every notebook
 
-From this repository root, run:
+From this repository root, create or update the course environment:
 
 ```bash
 uv sync
+```
+
+Then choose how you want to open the notebooks:
+
+- **VS Code (recommended):** open the repository folder and a `.ipynb` file, then select the repository's `.venv` kernel. You do not need to run JupyterLab separately.
+- **JupyterLab in your browser:** run:
+
+```bash
 uv run jupyter lab
 ```
+
+See [Using the Course Notebooks](content/docs/using-jupyter.md) for editor instructions and a brief explanation of Jupyter Notebook versus JupyterLab.
 
 The root `.venv` contains the dependencies for all course notebooks. Open notebooks under `content/sessions/`; no session-level installation is required. The optional local Hugging Face Transformers demonstration in Session 00 is explicitly marked **Google Colab only** and is skipped when run locally.
 

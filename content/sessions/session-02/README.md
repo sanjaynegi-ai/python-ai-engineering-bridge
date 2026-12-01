@@ -31,7 +31,7 @@ No new tools or packages are needed. Everything in this session uses the standar
 By the end of this session you will be able to:
 
 1. **Predict** the behaviour of names bound to mutable and immutable objects, including aliasing through assignment and function arguments, and **choose** between a shallow and a deep copy.
-2. **Explain** why only hashable objects can be dict keys or set members, and **use** tuples as composite keys.
+2. **Explain** why dict keys and set members must have stable hash and equality behaviour, and **use** hashable tuples as composite keys.
 3. **Apply** truthiness, `is None` and `==` versus `is` correctly, and **identify** cases where truthiness gives the wrong answer.
 4. **Write** loops with `enumerate` and `zip`, comprehensions for filtering and transforming, and slices for taking, skipping and reversing.
 5. **Choose** between list, tuple, dict and set for a given access pattern, and **justify** the choice in terms of lookups, uniqueness and mutability.
@@ -90,7 +90,7 @@ Clean a messy export of 16 synthetic incident tickets (inconsistent case and whi
 
 | Mistake | Instead |
 |---|---|
-| `b = a` to copy a list or dict | `a.copy()`, or `copy.deepcopy(a)` for nested data |
+| `b = a` to copy a list or dict | `a.copy()` for a shallow copy; rebuild nested parts or use `copy.deepcopy(a)` when full independence is required |
 | Calling a string method and discarding the result | `name = name.strip()`, since strings are immutable |
 | `if not value:` when `0` or `""` is a valid value | `if value is None:` |
 | `x is 1000` or `name is "platform"` | `==` for values; `is` only for `None` and sentinels |

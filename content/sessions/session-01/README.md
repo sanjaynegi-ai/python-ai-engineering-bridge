@@ -10,7 +10,7 @@ By the end you will have a working, version-controlled project that any teammate
 
 ## Why this matters
 
-Most of the time experienced developers lose in their first weeks with Python isn't spent on the language. It goes on environment problems: `ModuleNotFoundError` for a package you just installed, code that works on one laptop and not another, or an upgrade for one project that breaks another. These problems come from one Python-specific default: **packages install globally unless you opt into isolation.**
+Much of the time experienced developers lose in their first weeks with Python isn't spent on the language. It goes on environment problems: `ModuleNotFoundError` for a package you just installed, code that works on one laptop and not another, or an upgrade for one project that breaks another. A bare `pip install` targets whichever Python installation that `pip` belongs to; without a project environment, unrelated programs can share and conflict over those packages. Modern Python tooling therefore treats per-project isolation as the normal professional workflow.
 
 Understanding the runtime and environment model now saves you hours in every later session, from FastAPI services to RAG applications. It is also exactly what you'll need to explain when you debug someone else's broken setup in an AI engineering team.
 
@@ -56,9 +56,9 @@ Before you begin, install and check the following so that you can focus on the P
 
    This creates the `.venv` that the course notebooks use as their kernel.
 
-5. **LLM provider access.** This is optional today, and needed from Session 09. The course default is **OpenAI** with the model `gpt-5.6-terra`. Anthropic (example model `claude-haiku-5-5`; the more capable `claude-opus-5-5` costs about 40× as much), OpenRouter, or a free local model through **Ollama** (`llama3.2`) work too. Part 8 of the concepts notebook walks you through creating a key, setting a spending limit, and configuring `.env`. Doing it now gives you time to sort out billing or company approvals.
+5. **LLM provider access (optional preview).** You do not need an account or API key to complete Session 01. Provider access is needed from Session 09. Part 8 of the concepts notebook is clearly marked optional and can be postponed; doing it now only gives you extra time to resolve billing or company approvals.
 
-6. **Embeddings.** These are needed from Session 11. The default is OpenAI's `text-embedding-3-small`, which uses the same OpenAI key. For a free, local alternative, Part 9 shows **fastembed** (`BAAI/bge-small-en-v1.5`). It is already in the course environment and downloads a 67 MB model on first use.
+6. **Embeddings (optional preview).** These are not prerequisites for Session 01. Part 9 previews the idea for learners who want to read ahead; the course teaches and uses embeddings from Session 11. All optional network calls and model downloads are disabled by default.
 
 You do **not** need to install Python from python.org, or use `pip`, for this course.
 
@@ -66,14 +66,14 @@ You do **not** need to install Python from python.org, or use `pip`, for this co
 
 By the end of this session you will be able to:
 
-1. **Explain** what happens between running `python main.py` and seeing output, including which errors are caught before execution and which only appear at run time.
+1. **Explain** what happens between running `python main.py` and seeing output, including which errors are caught while Python compiles a file and which only appear when a particular line runs.
 2. **Explain** why virtual environments exist, and **inspect** which interpreter and environment a piece of code is actually running in.
 3. **Create** a uv project pinned to a specific Python version, and **add** runtime and development dependencies.
 4. **Describe** the role of `pyproject.toml`, `uv.lock`, `.python-version` and `.venv/`, and decide which belong in version control.
 5. **Reproduce** an environment exactly from a lockfile, and **detect** lockfile drift with `uv lock --check` and `uv sync --locked`.
 6. **Debug** a `ModuleNotFoundError` caused by running the wrong interpreter, using the Observe → Hypothesize → Inspect → Fix → Verify workflow.
-7. **Configure** an LLM provider (OpenAI by default, or Anthropic, OpenRouter or Ollama) through environment variables, and **explain** why API keys and model IDs belong in configuration rather than code.
-8. **Generate** text embeddings with OpenAI or locally with fastembed, **rank** documents by cosine similarity, and **explain** why vectors from different models must never be mixed.
+7. **Optional preview:** configure an LLM provider through environment variables, and **explain** why API keys and model IDs belong in configuration rather than code.
+8. **Optional preview:** generate text embeddings, rank documents by cosine similarity, and **explain** why vectors from different models must never be mixed.
 
 
 ## Concepts covered
@@ -90,6 +90,10 @@ By the end of this session you will be able to:
 | Selecting interpreters and kernels in VS Code and Jupyter | Independent implementation |
 | LLM provider configuration: `.env`, API keys, OpenAI-compatible `base_url`, provider-specific model IDs, model tiers and cost | Awareness (implemented in Session 09) |
 | Embeddings: OpenAI `text-embedding-3-small`, local fastembed, cosine similarity | Working knowledge (used from Session 11) |
+
+## Recommended self-study path
+
+Complete Parts 1–7 of the concepts notebook first; they are the core of this session and are required for the workbook. Then take the practice quiz and complete the workbook. Parts 8–9 are optional previews for later AI sessions. Skip them on a first pass if runtime, environments, imports or uv are still new, and return before Sessions 09 and 11 respectively.
 
 
 
@@ -143,7 +147,7 @@ Curated official documentation for this session: [`resources/references.md`](res
 
 ## Reflection questions
 
-1. Python catches only syntax errors before running. What practices would you put in place on a team to make up for the missing compile-time checks?
+1. Python catches syntax and a small set of other compile-time errors before running, but most name, type and attribute errors appear only when their line executes. What team practices make up for those missing static checks?
 2. Why do you think Python's packaging defaults ended up global, when npm's are per project? What does uv change, and what doesn't it change?
 3. When would committing `uv.lock` be the *wrong* choice? (Hint: think about libraries other people install, as opposed to applications.)
 4. In your current ecosystem, what is the equivalent of `uv sync --locked` in CI, and do your pipelines use it?

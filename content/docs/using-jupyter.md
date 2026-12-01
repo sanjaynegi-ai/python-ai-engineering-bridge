@@ -2,6 +2,12 @@
 
 Each session's notebooks explain the concepts, with runnable examples. You can use them in VS Code or in JupyterLab.
 
+## Jupyter Notebook and JupyterLab
+
+The word **notebook** can refer to the `.ipynb` document itself or to the classic Jupyter Notebook browser interface. The classic interface generally focuses on one notebook at a time.
+
+**JupyterLab** is the newer, IDE-like browser workspace. It can open multiple notebooks, terminals, text files and other tools together in tabs. Jupyter Notebook, JupyterLab and VS Code all work with the same `.ipynb` files and can use the same Python kernel; the main difference is the user interface around the notebook.
+
 ## Opening a notebook
 
 **In VS Code** (recommended): open the course repository folder, open a `.ipynb` file, and choose the `.venv` kernel with **Select Kernel → Python Environments**. See [`setup-vscode.md`](setup-vscode.md).
